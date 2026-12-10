@@ -1,18 +1,18 @@
 {
-  "version": "1.5.0",
-  "build": 202612102136,
-  "commit": "b285ff8",
-  "date": "2026-12-10T21:47:43.507Z",
-  "bundle": "bundles/flyt-202612102136.zip",
-  "size": 10567722,
-  "sha256": "93349ed46e0f132ee65ed44c8c9effed6a7ef16d49c9239bcdca2de127cccae9",
+  "version": "1.5.1",
+  "build": 202612102231,
+  "commit": "e9ed3ec",
+  "date": "2026-12-10T22:31:11.282Z",
+  "bundle": "bundles/flyt-202612102231.zip",
+  "size": 10579499,
+  "sha256": "89a66d2b768f23478362d9f1bea8fad45fe38ae91019100bbb82f820e542a6e0",
   "minNative": 5,
   "notes": [
-    "Mål med frekvens: «3 ganger i måneden», «25 ganger innen 1. mars» – med prognose",
-    "Telefonkalenderen (Google m.fl.) og kontakter rett inn i Flyt",
-    "Oppgaver med folk, «venter på», avhengigheter og prosjekter med milepæler",
-    "Nye vaner, utfordringer og 3D-ikoner",
-    "Rettet: Innstillinger kunne bli blanke, og oppdateringer og varsler hang på Android"
+    "Tempo på I dag: se hvilke mål som passer i dag, og kryss av med ett trykk",
+    "Vaner som «4 ganger i året» viser fremdrift for perioden, med feiring når målet er nådd",
+    "Varsler som dytter deg når du ligger bak et mål",
+    "Tall som teller opp, og ringer og diagrammer som tegner seg inn",
+    "Finpuss på små skjermer, i mørk modus og på PC"
   ],
   "apk": "https://raw.githubusercontent.com/ai2025no/flyt-releases/main/Flyt.apk"
 }
