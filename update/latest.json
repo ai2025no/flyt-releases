@@ -1,0 +1,18 @@
+{
+  "version": "1.5.0",
+  "build": 202612102136,
+  "commit": "b285ff8",
+  "date": "2026-12-10T21:47:43.507Z",
+  "bundle": "bundles/flyt-202612102136.zip",
+  "size": 10567722,
+  "sha256": "93349ed46e0f132ee65ed44c8c9effed6a7ef16d49c9239bcdca2de127cccae9",
+  "minNative": 5,
+  "notes": [
+    "Mål med frekvens: «3 ganger i måneden», «25 ganger innen 1. mars» – med prognose",
+    "Telefonkalenderen (Google m.fl.) og kontakter rett inn i Flyt",
+    "Oppgaver med folk, «venter på», avhengigheter og prosjekter med milepæler",
+    "Nye vaner, utfordringer og 3D-ikoner",
+    "Rettet: Innstillinger kunne bli blanke, og oppdateringer og varsler hang på Android"
+  ],
+  "apk": "https://raw.githubusercontent.com/ai2025no/flyt-releases/main/Flyt.apk"
+}
